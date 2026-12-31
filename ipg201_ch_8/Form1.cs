@@ -128,6 +128,11 @@ namespace ipg201_ch_8
             //Rectangle rect = new Rectangle(50, 50, 160, 90); // المستطيل الحاوي
             //g.DrawRectangle(Pens.Gray, rect);              // إظهار حدود المستطيل (اختياري)
             //g.DrawEllipse(Pens.Blue, rect);                // الشكل البيضوي يمس أضلاع المستطيل من الداخل
+
+            //Rectangle rect = new Rectangle(50, 50, 160, 90);
+            //rect.Location = new Point(240, 50);              
+            //g.FillRectangle(Brushes.Blue, rect);
+            //g.FillEllipse(Brushes.Red, rect);          
         }
     }
 }
